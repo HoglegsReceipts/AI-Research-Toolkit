@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use it in your research."
+type: software
+title: "AI Research Toolkit"
+authors:
+  - family-names: Townley
+    given-names: Steven
+version: "0.1.0"
+license: MIT

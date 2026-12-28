@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.egg-info/
+build/
+dist/
+.coverage*
+.ruff_cache/
+results/
+observatory_runs/
+TranscriptAudit-*/
+*.jsonl
+!examples/*.jsonl
+stats.csv
+.DS_Store
