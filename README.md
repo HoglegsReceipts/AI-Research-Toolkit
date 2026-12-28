@@ -6,6 +6,8 @@ Sixteen local tools for comparing model responses, keeping research records and 
 
 [Tool index](SCRIPT_INDEX.md) · [Methods](METHODOLOGY.md) · [Architecture](ARCHITECTURE.md) · [Source history](docs/provenance.md) · [Citation](CITATION.cff)
 
+New to text analysis? Try the [AI Newcomer Welcome Kit](https://github.com/HoglegRecipts/AI-Newcomer-Welcome-Kit) for an offline visual experiment and guided exercises.
+
 ## One word changes the result
 
 From the checkout root, use Python 3.11 or newer. This first command uses the standard library.
