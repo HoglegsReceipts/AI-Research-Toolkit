@@ -1,0 +1,18 @@
+# Local research inputs and outputs are intentionally excluded.
+*.txt
+!requirements-optional.txt
+*.json
+*.jsonl
+*.csv
+*.html
+*.png
+*.gif
+*.jpg
+*.pdf
+*.zip
+*.log
+*.pem
+*.key
+results/
+observatory_runs/
+__pycache__/

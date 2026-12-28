@@ -1,0 +1,12 @@
+cryptography
+httpx
+PyJWT
+Pillow
+chardet
+matplotlib
+PyYAML
+vaderSentiment
+torch
+transformers
+sentence-transformers
+mitmproxy

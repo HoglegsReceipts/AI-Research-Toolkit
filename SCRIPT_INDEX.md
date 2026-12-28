@@ -20,3 +20,8 @@ Run from the repository root. Each guide links directly to its source.
 | T14 | [Crash artifact comparison](docs/crash_compare.md) | Intermediate | Which identifiers and exception labels occur in both reports? |
 | T15 | [Decoder receipt lab](docs/decoder_provenance.md) | Advanced | Can a local experiment distinguish an altered fixture from an intact receipt? |
 | T16 | [Streaming trace lab](docs/trace.self_test.md) | Advanced | Can the receiver and the sender disagree about the same stream? |
+
+
+## Recovered Library research tools
+
+See the [Library-derived tool guide](library_tools/README.md) and [publication crosswalk](LIBRARY_IMPORT.md) for additional scripts, historical variants, dependencies, and provenance.

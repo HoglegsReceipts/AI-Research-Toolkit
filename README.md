@@ -53,3 +53,8 @@ Use working copies. The run ledger stores the full prompt and response. File and
 Built from Steven Townley’s Python and Pythonista collection with AI-assisted refactoring, reconstruction and testing. [Changes](CHANGELOG.md) · [Contribute](CONTRIBUTING.md) · [MIT](LICENSE)
 
 For an experiment in hindsight, try `python -m inwalls.milplus --demo --mode satirical --seed 42`.
+
+
+## Recovered Library research tools
+
+See the [Library-derived tool guide](library_tools/README.md) and [publication crosswalk](LIBRARY_IMPORT.md) for additional scripts, historical variants, dependencies, and provenance.
