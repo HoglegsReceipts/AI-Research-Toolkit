@@ -50,7 +50,7 @@ Keep the checkout for examples and tests. The trace lab runs eight synthetic loc
 
 Use working copies. The run ledger stores the full prompt and response. File and transcript reports can contain identifying text. The examples are synthetic. Keep private material outside the checkout and read [handling guidance](SECURITY.md) before inspecting documents.
 
-Built from Steven Townley’s Python and Pythonista collection with AI-assisted refactoring, reconstruction and testing. [Changes](CHANGELOG.md) · [Contribute](CONTRIBUTING.md) · [MIT](LICENSE)
+Built from Steven Townley’s Python and Pythonista collection with ChatGPT (OpenAI) assistance in refactoring, reconstruction, implementation, documentation and testing. [Changes](CHANGELOG.md) · [Contribute](CONTRIBUTING.md) · [MIT](LICENSE)
 
 For an experiment in hindsight, try `python -m inwalls.milplus --demo --mode satirical --seed 42`.
 
