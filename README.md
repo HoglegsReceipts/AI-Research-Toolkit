@@ -58,3 +58,9 @@ For an experiment in hindsight, try `python -m inwalls.milplus --demo --mode sat
 ## Recovered Library research tools
 
 See the [Library-derived tool guide](library_tools/README.md) and [publication crosswalk](LIBRARY_IMPORT.md) for additional scripts, historical variants, dependencies, and provenance.
+
+---
+
+> “Some of the tools that helped us discover the limitations of artificial intelligence also helped us discover the extent of our own potential.”
+>
+> — Inwalls Research
